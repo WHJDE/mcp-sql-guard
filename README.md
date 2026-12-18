@@ -9,6 +9,8 @@
 
 零第三方依赖（纯 Python 标准库），`pip install` 都不需要，配置好 `command` 就能接进任何支持 MCP 的客户端。
 
+> **English summary**: A read-only SQLite MCP server for AI agents. Five defence layers — read-only connection, SQL pre-check, `sqlite3` authorizer, sensitive-column denylist, timeout/rate-limit/audit — all standard library, speaking JSON-RPC 2.0 over stdio (`initialize`, `tools/list`, `tools/call`), 55 tests.
+
 ## 为什么需要它
 
 让 AI 查数据库，最常见的翻车方式不是“查不到”，而是：
